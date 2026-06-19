@@ -1,0 +1,6 @@
+{
+  "name": "Reasons Why I Love You",
+  "description": "An enchanting gift-box experience with interactive birthday stage, microphone-driven candle blowing, gentle romantic ambient music, and 100 beautifully themed cards.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
